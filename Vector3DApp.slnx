@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../lab 5/lab 5/lab 5.vcxproj" Id="ffce2a91-a647-4b85-8e5e-29a12f6210a2" />
+  <Project Path="Vector3DApp.vcxproj" Id="d308f890-0513-43c1-96a4-0a75130f7ffd" />
+</Solution>
